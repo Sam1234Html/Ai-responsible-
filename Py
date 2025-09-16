@@ -1,0 +1,28 @@
+# 🕵️ Responsible AI Inspector Blog
+
+## Case 1: The Hiring Bot
+### What’s happening  
+A company uses an AI system to **screen job applicants**. It looks at resumes and automatically decides who gets rejected or shortlisted.
+
+### What’s problematic  
+The bot **rejects more female applicants with career gaps**, often due to maternity leave. That’s **bias** in action — the AI is learning from historical data that already contained gender discrimination. 🚨
+
+### One improvement idea  
+Retrain the model with **fairness constraints** and include **diverse training data**. Also, add a transparency feature so candidates know *why* they were rejected.
+
+---
+
+## Case 2: The School Proctoring AI
+### What’s happening  
+An AI system watches students through webcams during exams. It flags “cheating” if a student looks away too often.
+
+### What’s problematic  
+The AI **flags neurodivergent students** (like those with ADHD or autism) unfairly, just because their natural eye movement doesn’t match the “normal” training data. This is a **fairness + accessibility issue**. 🚨
+
+### One improvement idea  
+Introduce **multi-factor evidence** (keyboard use, audio cues, test patterns) instead of relying on eye movements alone. Also, let human teachers review flagged cases before punishing students.
+
+---
+
+✨ **Inspector’s Closing Note:**  
+AI should be like a good village elder — **fair, transparent, and kind**. When bias sneaks in, it’s our job to shine a torch on it and fix it. 🔦
